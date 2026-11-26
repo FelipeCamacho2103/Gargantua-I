@@ -1,0 +1,20 @@
+# Archivos ZIP duplicados o mayores al límite de 100 MB de GitHub
+Altium/PCB_Rocket (2).zip
+Altium/PCB_Rocket.zip
+Altium/PCB_Rocket/Library (2).zip
+Altium/PCB_Rocket/Library.zip
+
+# Historial automático de Altium Designer
+Altium/**/History/
+Altium/**/Project Logs for */
+
+# Compilación local de PlatformIO y Python
+Prueba de Concepto/.pio/
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store

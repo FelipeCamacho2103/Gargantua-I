@@ -1,0 +1,3 @@
+Record=TopLevelDocument|FileName=Peripherics.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=Peripherics.SchDoc|FileName=Sources.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=Peripherics.SchDoc|FileName=STM_MCU.SchDoc|SheetNumber=1
