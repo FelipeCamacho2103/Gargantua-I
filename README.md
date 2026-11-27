@@ -26,6 +26,7 @@ Computadora de vuelo en PCB personalizada de 2 capas para un cohete experimental
   * [`DR-GAR-03_Resumen_Firmware.pdf`](Docs/DR-GAR-03_Resumen_Firmware.pdf) — Resumen ejecutivo y propuesta actualizada de firmware.
   * [`DR-GAR-04_Arquitectura_Diagramas.pdf`](Docs/DR-GAR-04_Arquitectura_Diagramas.pdf) — Diagrama de contexto, diagrama de bloques y organigrama funcional.
   * [`AN-GAR-01_Adquisicion_IMU_Flash.pdf`](Docs/AN-GAR-01_Adquisicion_IMU_Flash.pdf) — Nota de aplicación: adquisición inercial a 208 Hz y registro NOR Flash en 8 KB de RAM.
+  * [`AN-GAR-02_Integracion_Completa_Gargantua_I.pdf`](Docs/AN-GAR-02_Integracion_Completa_Gargantua_I.pdf) — Nota de aplicación maestra (10 págs.): diseño integral, potencia, firmware, PCB 3D, PoC y protocolo de *bring-up*.
   * [`Presentacion_Gargantua_I.pdf`](Docs/Presentacion_Gargantua_I.pdf) — Presentación ejecutiva (6 min).
 * **[`Altium/PCB_Rocket/`](Altium/PCB_Rocket/)** — Esquemáticos (`STM_MCU.SchDoc`, `Peripherics.SchDoc`, `Sources.SchDoc`), PCB de 2 capas, BOM (`PCB_Project.xlsx`), modelo 3D STEP y archivos Gerber.
 * **[`DataSheets/`](DataSheets/)** — Hojas de datos oficiales de todos los componentes críticos de la BOM.
