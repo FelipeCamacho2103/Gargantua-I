@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 GARGANTÚA I
+#  GARGANTÚA I
 ### Aviónica Embebida y Telemetría Propia para Cohete Experimental de Agua
 
 ![MCU](https://img.shields.io/badge/MCU-STM32F030C8T6TR-03234B?style=for-the-badge&logo=stmicroelectronics)
@@ -19,7 +19,7 @@
 
 ---
 
-## 📌 Acerca del Proyecto
+##  Acerca del Proyecto
 
 **Gargantúa I** es una plataforma académica abierta de **aviónica embebida** desarrollada en la asignatura **Diseño Electrónico** (Universidad Nacional de Colombia, Sede Manizales — DIEEC).
 
@@ -34,7 +34,7 @@ En cohetería experimental universitaria de pequeña escala es difícil medir y 
 
 ---
 
-## 🧩 Arquitectura de Hardware y Pinout Verificado
+##  Arquitectura de Hardware y Pinout Verificado
 
 ```mermaid
 flowchart LR
@@ -68,7 +68,7 @@ flowchart LR
 
 ---
 
-## ⚡ Resumen de Potencia y Gestión Térmica (`DR-GAR-02`)
+##  Resumen de Potencia y Gestión Térmica (`DR-GAR-02`)
 
 * **Eficiencia global:** **87.6 %** en operación promedio (**0.833 W** en batería, `112.4 mA`) y **88.8 %** en pico simultáneo (**7.27 W**, LoRa Tx 620 mA + SG90 stall 650 mA = **1.27 A** en 5 V).
 * **Autonomía teórica (80 % DoD):** **6.04 horas (~363 min)** con batería **LiPo 2S 850 mAh** (4.62 h con alternativa de 650 mAh).
@@ -77,7 +77,7 @@ flowchart LR
 
 ---
 
-## 🧠 Arquitectura de Firmware y Registro en 8 KB de SRAM (`AN-GAR-01`)
+##  Arquitectura de Firmware y Registro en 8 KB de SRAM (`AN-GAR-01`)
 
 ```mermaid
 stateDiagram-v2
@@ -97,7 +97,7 @@ stateDiagram-v2
 
 ---
 
-## 📚 Documentación de Ingeniería (`Docs/`)
+##  Documentación de Ingeniería (`Docs/`)
 
 | Documento | Descripción |
 | :--- | :--- |
@@ -111,7 +111,7 @@ stateDiagram-v2
 
 ---
 
-## 🧪 Prueba de Concepto (`Prueba de Concepto/`)
+##  Prueba de Concepto (`Prueba de Concepto/`)
 
 Incluye un prototipo funcional previo (`NUCLEO-L476RG` + IMU I²C `GY-521`) en **PlatformIO** con acceso directo a registros y un visualizador 3D en Python (`visor_imu.py`):
 
@@ -124,7 +124,7 @@ py visor/visor_imu.py --demo
 
 ---
 
-## 📂 Estructura del Repositorio
+##  Estructura del Repositorio
 
 ```text
 Rocket/
@@ -138,7 +138,7 @@ Rocket/
 
 ---
 
-## 🚦 Estado del Proyecto
+##  Estado del Proyecto
 
 - [x] Definición de producto, SRD y priorización MoSCoW (`DR-GAR-01`)
 - [x] Análisis de potencia, Power Tree y gestión térmica (`DR-GAR-02`)
