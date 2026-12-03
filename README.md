@@ -1,4 +1,4 @@
-# 🚀 GARGANTÚA I — Aviónica y Telemetría Experimental
+#  GARGANTÚA I — Aviónica y Telemetría Experimental
 
 Computadora de vuelo en PCB personalizada de 2 capas para un cohete experimental de agua (botella PET de 3 L), desarrollada en la asignatura **Diseño Electrónico** — **Universidad Nacional de Colombia, Sede Manizales (DIEEC)**.
 
